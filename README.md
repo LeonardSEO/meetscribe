@@ -93,6 +93,8 @@ Meetscribe is under active development. A few things have not been verified by h
 
 ## Licenses and attribution
 
+LeonardSEO’s original contributions are licensed under [MITNC-1.0](LICENSE). Upstream material remains under [MIT](LICENSE).
+
 - **Meetscribe** is based on [OpenWhispr](https://github.com/OpenWhispr/openwhispr), released under the MIT license. OpenWhispr's copyright notice and license text are in the [OpenWhispr repository](https://github.com/OpenWhispr/openwhispr/blob/main/LICENSE). Our thanks go to the OpenWhispr team.
 - **Orukeet speech model** by Oruk AI ([huggingface.co/oruk/orukeet](https://huggingface.co/oruk/orukeet)), derived from NVIDIA Parakeet TDT 0.6B v3, under **CC BY-SA 4.0**. The model is downloaded on first launch and is not included in this repository.
 

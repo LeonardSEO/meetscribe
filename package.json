@@ -98,7 +98,7 @@
   "author": {
     "name": "Meetscribe"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "devDependencies": {
     "@electron/notarize": "^3.0.1",
     "@eslint/js": "^10.0.1",
